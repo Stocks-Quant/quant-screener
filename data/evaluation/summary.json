@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-11-27T20:19:17Z",
+  "generated_at": "2026-12-01T00:25:31Z",
   "horizon_trading_days": 10,
   "hit_definition": "|Überrendite ggü. Sektor-ETF nach 10 Handelstagen| >= 2.0 Sigma (Sigma aus 60 Tagen vor dem Signal)",
   "groups": {
     "alle_tickertage": {
-      "n": 2219,
-      "hits": 178,
-      "hit_rate": 0.08021631365479946,
+      "n": 2319,
+      "hits": 182,
+      "hit_rate": 0.07848210435532557,
       "ci95": [
-        0.06962638494656057,
-        0.09225721485650235
+        0.06822040157940616,
+        0.09013805041318775
       ],
-      "mean_abs_excess_z": 0.843009585276989
+      "mean_abs_excess_z": 0.8390840318684261
     },
     "erhoehtes_volumen": {
-      "n": 199,
+      "n": 206,
       "hits": 16,
-      "hit_rate": 0.08040201005025126,
+      "hit_rate": 0.07766990291262135,
       "ci95": [
-        0.05009371350323165,
-        0.1266037686700504
+        0.048371132592826445,
+        0.12243198747488176
       ],
-      "mean_abs_excess_z": 0.8621614083784951
+      "mean_abs_excess_z": 0.8562374888088824
     },
     "kandidaten": {
-      "n": 46,
+      "n": 48,
       "hits": 6,
-      "hit_rate": 0.13043478260869565,
+      "hit_rate": 0.125,
       "ci95": [
-        0.06117757137492025,
-        0.2566613423036133
+        0.05856971750400844,
+        0.24700727086054822
       ],
-      "mean_abs_excess_z": 0.9636506560676246
+      "mean_abs_excess_z": 0.9544647422554032
     },
     "kandidaten_ohne_quartalszahlen": {
       "n": 9,
@@ -44,16 +44,16 @@
       "mean_abs_excess_z": 1.1999217758938348
     },
     "alle_ohne_quartalszahlen": {
-      "n": 1462,
-      "hits": 74,
-      "hit_rate": 0.0506155950752394,
+      "n": 1550,
+      "hits": 77,
+      "hit_rate": 0.04967741935483871,
       "ci95": [
-        0.0405095460141343,
-        0.06307708981336575
+        0.03992996631849306,
+        0.061651559108551746
       ],
-      "mean_abs_excess_z": 0.7403459989719555
+      "mean_abs_excess_z": 0.7397594914630933
     }
   },
   "first_session": "2026-10-13",
-  "last_session": "2026-11-11"
+  "last_session": "2026-11-12"
 }

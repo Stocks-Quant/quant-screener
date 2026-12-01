@@ -1,0 +1,67 @@
+{
+  "session": "2026-11-27",
+  "generated_at": "2026-12-01T00:25:30Z",
+  "status": "OK",
+  "source": "Yahoo Finance via yfinance 1.8.0 (inoffizielle Schnittstelle, Daten verzögert)",
+  "oi_status": "TEILWEISE",
+  "n_tickers": 101,
+  "n_complete": 91,
+  "n_baseline_ok": 101,
+  "min_history": 15,
+  "market_elevated_share": 0.0,
+  "rules": {
+    "unusual": "robustes z des Optionsvolumens >= 2.0 und mindestens 2.0x Median der eigenen letzten 30 Tage",
+    "opened": "OI an den aktivsten Kontrakten gestiegen um >= 30 % ihres Volumens",
+    "price_quiet": "|Kurs-z| < 1.0 (Tagesrendite relativ zur eigenen 20-Tage-Volatilität)",
+    "ranking": "nach Ungewöhnlichkeit relativ zur eigenen Historie, nicht nach absoluter Größe"
+  },
+  "cannot_determine": [
+    "ob das Volumen Käufe oder Verkäufe waren (jeder Kontrakt hat einen Käufer und einen Verkäufer)",
+    "ob der Handel für die Gegenseite eröffnend oder schließend war",
+    "ob es sich um eine Richtungswette oder um eine Absicherung handelt"
+  ],
+  "candidates": [],
+  "elevated_not_candidates": [],
+  "incomplete": [
+    {
+      "symbol": "AAPL",
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
+    },
+    {
+      "symbol": "AMD",
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
+    },
+    {
+      "symbol": "AMZN",
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
+    },
+    {
+      "symbol": "AVGO",
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
+    },
+    {
+      "symbol": "GOOGL",
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
+    },
+    {
+      "symbol": "META",
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
+    },
+    {
+      "symbol": "MSFT",
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
+    },
+    {
+      "symbol": "MU",
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
+    },
+    {
+      "symbol": "NVDA",
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
+    },
+    {
+      "symbol": "TSLA",
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
+    }
+  ]
+}
