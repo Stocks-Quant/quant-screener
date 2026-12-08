@@ -1,6 +1,6 @@
 {
   "session": "2026-12-04",
-  "generated_at": "2026-12-08T00:52:08Z",
+  "generated_at": "2026-12-08T02:55:04Z",
   "status": "OK",
   "source": "Yahoo Finance via yfinance 1.8.0 (inoffizielle Schnittstelle, Daten verzögert)",
   "oi_status": "TEILWEISE",
@@ -203,7 +203,7 @@
         "price_fetched_at": "2026-12-05T03:07:36Z",
         "options_fetched_at": "2026-12-05T03:07:36Z",
         "options_last_trade_et": "2026-12-04T15:59:58-05:00",
-        "oi_after_fetched_at": "2026-12-08T00:52:07Z"
+        "oi_after_fetched_at": "2026-12-08T02:55:02Z"
       }
     }
   ],

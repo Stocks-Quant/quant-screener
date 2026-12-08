@@ -2,9 +2,9 @@
   "run": "morning",
   "status": "OK",
   "session": "2026-12-04",
-  "started_at": "2026-12-08T00:45:29Z",
-  "finished_at": "2026-12-08T00:52:07Z",
-  "attempt": 1,
+  "started_at": "2026-12-08T02:54:09Z",
+  "finished_at": "2026-12-08T02:55:02Z",
+  "attempt": 2,
   "source": "Yahoo Finance via yfinance 1.8.0 (inoffizielle Schnittstelle, Daten verzögert)",
   "oi_status": "TEILWEISE",
   "oi_unchanged_share": 0.0,
@@ -22,8 +22,8 @@
     "NVDA",
     "TSLA"
   ],
-  "symbols_kept_from_previous_attempt": 0,
-  "request_count": 914,
+  "symbols_kept_from_previous_attempt": 91,
+  "request_count": 130,
   "errors": [
     "AAPL 2026-12-07: Optionskette AAPL 2026-12-07: Verfallstermin nicht mehr gelistet",
     "AMD 2026-12-07: Optionskette AMD 2026-12-07: Verfallstermin nicht mehr gelistet",
