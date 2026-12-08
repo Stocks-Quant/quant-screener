@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T04:32:53Z",
+  "generated_at": "2026-12-08T05:47:54Z",
   "horizon_trading_days": 10,
   "hit_definition": "|Überrendite ggü. Sektor-ETF nach 10 Handelstagen| >= 2.0 Sigma (Sigma aus 60 Tagen vor dem Signal)",
   "groups": {
