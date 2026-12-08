@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-04T19:59:27Z",
+  "generated_at": "2026-12-08T00:52:10Z",
   "horizon_trading_days": 10,
   "hit_definition": "|Überrendite ggü. Sektor-ETF nach 10 Handelstagen| >= 2.0 Sigma (Sigma aus 60 Tagen vor dem Signal)",
   "groups": {
     "alle_tickertage": {
-      "n": 2725,
-      "hits": 194,
-      "hit_rate": 0.07119266055045871,
+      "n": 2828,
+      "hits": 200,
+      "hit_rate": 0.07072135785007072,
       "ci95": [
-        0.062129236003493786,
-        0.08146341517860488
+        0.0618436368235091,
+        0.0807637745514774
       ],
-      "mean_abs_excess_z": 0.808738117090686
+      "mean_abs_excess_z": 0.8054857661354814
     },
     "erhoehtes_volumen": {
-      "n": 222,
-      "hits": 17,
-      "hit_rate": 0.07657657657657657,
+      "n": 233,
+      "hits": 18,
+      "hit_rate": 0.07725321888412018,
       "ci95": [
-        0.04835721398178351,
-        0.11920093296722849
+        0.04942200396946946,
+        0.118798443789708
       ],
-      "mean_abs_excess_z": 0.8533178093174827
+      "mean_abs_excess_z": 0.8540498844429557
     },
     "kandidaten": {
-      "n": 51,
+      "n": 52,
       "hits": 6,
-      "hit_rate": 0.11764705882352941,
+      "hit_rate": 0.11538461538461539,
       "ci95": [
-        0.05504998764172768,
-        0.23381102297794787
+        0.05396895756082726,
+        0.22971918891062054
       ],
-      "mean_abs_excess_z": 0.9504615893216718
+      "mean_abs_excess_z": 0.9499056959848668
     },
     "kandidaten_ohne_quartalszahlen": {
       "n": 11,
@@ -44,16 +44,16 @@
       "mean_abs_excess_z": 1.0637222124826775
     },
     "alle_ohne_quartalszahlen": {
-      "n": 1917,
-      "hits": 84,
-      "hit_rate": 0.04381846635367762,
+      "n": 2014,
+      "hits": 89,
+      "hit_rate": 0.044190665342601784,
       "ci95": [
-        0.035531495979224094,
-        0.053930123344305754
+        0.03604921674780056,
+        0.05406766854190701
       ],
-      "mean_abs_excess_z": 0.7124120046708948
+      "mean_abs_excess_z": 0.7120751911860034
     }
   },
   "first_session": "2026-10-13",
-  "last_session": "2026-11-18"
+  "last_session": "2026-11-19"
 }

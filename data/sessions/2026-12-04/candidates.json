@@ -1,0 +1,266 @@
+{
+  "session": "2026-12-04",
+  "generated_at": "2026-12-08T00:52:08Z",
+  "status": "OK",
+  "source": "Yahoo Finance via yfinance 1.8.0 (inoffizielle Schnittstelle, Daten verzögert)",
+  "oi_status": "TEILWEISE",
+  "n_tickers": 101,
+  "n_complete": 91,
+  "n_baseline_ok": 101,
+  "min_history": 15,
+  "market_elevated_share": 0.0297029702970297,
+  "rules": {
+    "unusual": "robustes z des Optionsvolumens >= 2.0 und mindestens 2.0x Median der eigenen letzten 30 Tage",
+    "opened": "OI an den aktivsten Kontrakten gestiegen um >= 30 % ihres Volumens",
+    "price_quiet": "|Kurs-z| < 1.0 (Tagesrendite relativ zur eigenen 20-Tage-Volatilität)",
+    "ranking": "nach Ungewöhnlichkeit relativ zur eigenen Historie, nicht nach absoluter Größe"
+  },
+  "cannot_determine": [
+    "ob das Volumen Käufe oder Verkäufe waren (jeder Kontrakt hat einen Käufer und einen Verkäufer)",
+    "ob der Handel für die Gegenseite eröffnend oder schließend war",
+    "ob es sich um eine Richtungswette oder um eine Absicherung handelt"
+  ],
+  "candidates": [
+    {
+      "rank": 1,
+      "symbol": "IBM",
+      "name": "IBM",
+      "sector": "Information Technology",
+      "option_volume": 69575.0,
+      "baseline_median": 23598.0,
+      "option_volume_ratio": 2.948343079922027,
+      "option_volume_z": 2.4972130525016616,
+      "option_volume_pctile": 90.0,
+      "baseline_n": 30,
+      "call_volume": 49067.0,
+      "put_volume": 20508.0,
+      "cp_ratio": 2.392578505948898,
+      "cp_ratio_30d": 2.0915335453831947,
+      "delta_oi_calls": 11266.0,
+      "delta_oi_puts": 9430.0,
+      "top_open_share": 0.3580126643935704,
+      "oi_classification": "überwiegend neu eröffnet",
+      "oi_base_check": "OK",
+      "oi_consistency": "",
+      "price": {
+        "close": 270.6099853515625,
+        "return_1d": -0.014781475507664288,
+        "price_z": -0.5169488931006647,
+        "sector_etf": "XLK",
+        "sector_return_1d": -0.03758452879846508,
+        "stock_rel_volume_30d": 1.5746376514862148
+      },
+      "events": {
+        "next_earnings": "UNAVAILABLE",
+        "days_to_earnings": "UNAVAILABLE",
+        "ex_dividend_date": "UNAVAILABLE",
+        "structural_event": "UNAVAILABLE"
+      },
+      "boring_hints_from_code": [],
+      "top_contracts": [
+        {
+          "contract": "IBM270219C00325000",
+          "type": "call",
+          "expiry": "2027-02-19",
+          "strike": 325.0,
+          "volume": 5007.0,
+          "oi_start": 95.0,
+          "oi_after": 5085.0,
+          "delta_oi": 4990.0,
+          "in_the_money": false,
+          "last_price": 5.0,
+          "implied_vol": 0.41913422668457034,
+          "note": ""
+        },
+        {
+          "contract": "IBM261218C00300000",
+          "type": "call",
+          "expiry": "2026-12-18",
+          "strike": 300.0,
+          "volume": 4327.0,
+          "oi_start": 6783.0,
+          "oi_after": 5554.0,
+          "delta_oi": -1229.0,
+          "in_the_money": false,
+          "last_price": 1.65,
+          "implied_vol": 0.46753462158203124,
+          "note": ""
+        },
+        {
+          "contract": "IBM270319C00400000",
+          "type": "call",
+          "expiry": "2027-03-19",
+          "strike": 400.0,
+          "volume": 3954.0,
+          "oi_start": 2923.0,
+          "oi_after": 3400.0,
+          "delta_oi": 477.0,
+          "in_the_money": false,
+          "last_price": 1.46,
+          "implied_vol": 0.4415339050292969,
+          "note": ""
+        },
+        {
+          "contract": "IBM261211C00300000",
+          "type": "call",
+          "expiry": "2026-12-11",
+          "strike": 300.0,
+          "volume": 2817.0,
+          "oi_start": 1088.0,
+          "oi_after": 1866.0,
+          "delta_oi": 778.0,
+          "in_the_money": false,
+          "last_price": 0.85,
+          "implied_vol": 0.5419967675781252,
+          "note": ""
+        },
+        {
+          "contract": "IBM270115C00300000",
+          "type": "call",
+          "expiry": "2027-01-15",
+          "strike": 300.0,
+          "volume": 1963.0,
+          "oi_start": 8737.0,
+          "oi_after": 8675.0,
+          "delta_oi": -62.0,
+          "in_the_money": false,
+          "last_price": 4.4,
+          "implied_vol": 0.39197385375976557,
+          "note": ""
+        },
+        {
+          "contract": "IBM261218P00265000",
+          "type": "put",
+          "expiry": "2026-12-18",
+          "strike": 265.0,
+          "volume": 1858.0,
+          "oi_start": 394.0,
+          "oi_after": 1976.0,
+          "delta_oi": 1582.0,
+          "in_the_money": false,
+          "last_price": 7.07,
+          "implied_vol": 0.5249070947265625,
+          "note": ""
+        },
+        {
+          "contract": "IBM270219C00350000",
+          "type": "call",
+          "expiry": "2027-02-19",
+          "strike": 350.0,
+          "volume": 1424.0,
+          "oi_start": 3404.0,
+          "oi_after": 3758.0,
+          "delta_oi": 354.0,
+          "in_the_money": false,
+          "last_price": 2.55,
+          "implied_vol": 0.43848217773437503,
+          "note": ""
+        },
+        {
+          "contract": "IBM261211P00267500",
+          "type": "put",
+          "expiry": "2026-12-11",
+          "strike": 267.5,
+          "volume": 1146.0,
+          "oi_start": 69.0,
+          "oi_after": 1063.0,
+          "delta_oi": 994.0,
+          "in_the_money": false,
+          "last_price": 6.14,
+          "implied_vol": 0.5134326000976561,
+          "note": ""
+        },
+        {
+          "contract": "IBM270115P00280000",
+          "type": "put",
+          "expiry": "2027-01-15",
+          "strike": 280.0,
+          "volume": 1103.0,
+          "oi_start": 442.0,
+          "oi_after": 1110.0,
+          "delta_oi": 668.0,
+          "in_the_money": true,
+          "last_price": 16.45,
+          "implied_vol": 0.3819031536865234,
+          "note": ""
+        },
+        {
+          "contract": "IBM261211C00280000",
+          "type": "call",
+          "expiry": "2026-12-11",
+          "strike": 280.0,
+          "volume": 1037.0,
+          "oi_start": 656.0,
+          "oi_after": 924.0,
+          "delta_oi": 268.0,
+          "in_the_money": false,
+          "last_price": 3.87,
+          "implied_vol": 0.5028125891113282,
+          "note": ""
+        }
+      ],
+      "timestamps": {
+        "price_fetched_at": "2026-12-05T03:07:36Z",
+        "options_fetched_at": "2026-12-05T03:07:36Z",
+        "options_last_trade_et": "2026-12-04T15:59:58-05:00",
+        "oi_after_fetched_at": "2026-12-08T00:52:07Z"
+      }
+    }
+  ],
+  "elevated_not_candidates": [
+    {
+      "symbol": "UNH",
+      "option_volume_z": 4.353347895002887,
+      "option_volume_ratio": 3.8805018973199528,
+      "reason": "OI-Veränderung: gemischt, nicht eindeutig"
+    },
+    {
+      "symbol": "UNP",
+      "option_volume_z": 3.773963004285217,
+      "option_volume_ratio": 6.643765903307888,
+      "reason": "OI-Veränderung: überwiegend geschlossen"
+    }
+  ],
+  "incomplete": [
+    {
+      "symbol": "AAPL",
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
+    },
+    {
+      "symbol": "AMD",
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
+    },
+    {
+      "symbol": "AMZN",
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
+    },
+    {
+      "symbol": "AVGO",
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
+    },
+    {
+      "symbol": "GOOGL",
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
+    },
+    {
+      "symbol": "META",
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
+    },
+    {
+      "symbol": "MSFT",
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
+    },
+    {
+      "symbol": "MU",
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
+    },
+    {
+      "symbol": "NVDA",
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
+    },
+    {
+      "symbol": "TSLA",
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
+    }
+  ]
+}
