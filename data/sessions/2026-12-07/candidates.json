@@ -1,7 +1,431 @@
 {
   "session": "2026-12-07",
-  "generated_at": "2026-12-08T05:47:53Z",
-  "status": "NO_DATA",
-  "message": "Keine Abenddaten für 2026-12-07: Optionsvolumen UNAVAILABLE, keine Analyse möglich.",
-  "candidates": []
+  "generated_at": "2026-12-08T22:36:53Z",
+  "status": "OK",
+  "source": "Yahoo Finance via yfinance 1.8.0 (inoffizielle Schnittstelle, Daten verzögert)",
+  "oi_status": "UNGEPRÜFT",
+  "n_tickers": 101,
+  "n_complete": 0,
+  "n_baseline_ok": 101,
+  "min_history": 15,
+  "market_elevated_share": 0.0,
+  "rules": {
+    "unusual": "robustes z des Optionsvolumens >= 2.0 und mindestens 2.0x Median der eigenen letzten 30 Tage",
+    "opened": "OI an den aktivsten Kontrakten gestiegen um >= 30 % ihres Volumens",
+    "price_quiet": "|Kurs-z| < 1.0 (Tagesrendite relativ zur eigenen 20-Tage-Volatilität)",
+    "ranking": "nach Ungewöhnlichkeit relativ zur eigenen Historie, nicht nach absoluter Größe"
+  },
+  "cannot_determine": [
+    "ob das Volumen Käufe oder Verkäufe waren (jeder Kontrakt hat einen Käufer und einen Verkäufer)",
+    "ob der Handel für die Gegenseite eröffnend oder schließend war",
+    "ob es sich um eine Richtungswette oder um eine Absicherung handelt"
+  ],
+  "candidates": [],
+  "elevated_not_candidates": [],
+  "incomplete": [
+    {
+      "symbol": "AAPL",
+      "issues": ""
+    },
+    {
+      "symbol": "ABBV",
+      "issues": ""
+    },
+    {
+      "symbol": "ABT",
+      "issues": ""
+    },
+    {
+      "symbol": "ACN",
+      "issues": ""
+    },
+    {
+      "symbol": "ADBE",
+      "issues": ""
+    },
+    {
+      "symbol": "AMAT",
+      "issues": ""
+    },
+    {
+      "symbol": "AMD",
+      "issues": ""
+    },
+    {
+      "symbol": "AMGN",
+      "issues": ""
+    },
+    {
+      "symbol": "AMT",
+      "issues": ""
+    },
+    {
+      "symbol": "AMZN",
+      "issues": ""
+    },
+    {
+      "symbol": "ANET",
+      "issues": ""
+    },
+    {
+      "symbol": "AVGO",
+      "issues": ""
+    },
+    {
+      "symbol": "AXP",
+      "issues": ""
+    },
+    {
+      "symbol": "BA",
+      "issues": ""
+    },
+    {
+      "symbol": "BAC",
+      "issues": ""
+    },
+    {
+      "symbol": "BKNG",
+      "issues": ""
+    },
+    {
+      "symbol": "BLK",
+      "issues": ""
+    },
+    {
+      "symbol": "BMY",
+      "issues": ""
+    },
+    {
+      "symbol": "BNY",
+      "issues": ""
+    },
+    {
+      "symbol": "BRK.B",
+      "issues": ""
+    },
+    {
+      "symbol": "C",
+      "issues": ""
+    },
+    {
+      "symbol": "CAT",
+      "issues": ""
+    },
+    {
+      "symbol": "CMCSA",
+      "issues": ""
+    },
+    {
+      "symbol": "COF",
+      "issues": ""
+    },
+    {
+      "symbol": "COP",
+      "issues": ""
+    },
+    {
+      "symbol": "COST",
+      "issues": ""
+    },
+    {
+      "symbol": "CRM",
+      "issues": ""
+    },
+    {
+      "symbol": "CSCO",
+      "issues": ""
+    },
+    {
+      "symbol": "CVS",
+      "issues": ""
+    },
+    {
+      "symbol": "CVX",
+      "issues": ""
+    },
+    {
+      "symbol": "DE",
+      "issues": ""
+    },
+    {
+      "symbol": "DELL",
+      "issues": ""
+    },
+    {
+      "symbol": "DHR",
+      "issues": ""
+    },
+    {
+      "symbol": "DIS",
+      "issues": ""
+    },
+    {
+      "symbol": "DUK",
+      "issues": ""
+    },
+    {
+      "symbol": "EMR",
+      "issues": ""
+    },
+    {
+      "symbol": "FDX",
+      "issues": ""
+    },
+    {
+      "symbol": "GD",
+      "issues": ""
+    },
+    {
+      "symbol": "GE",
+      "issues": ""
+    },
+    {
+      "symbol": "GEV",
+      "issues": ""
+    },
+    {
+      "symbol": "GILD",
+      "issues": ""
+    },
+    {
+      "symbol": "GM",
+      "issues": ""
+    },
+    {
+      "symbol": "GOOG",
+      "issues": ""
+    },
+    {
+      "symbol": "GOOGL",
+      "issues": ""
+    },
+    {
+      "symbol": "GS",
+      "issues": ""
+    },
+    {
+      "symbol": "HD",
+      "issues": ""
+    },
+    {
+      "symbol": "IBM",
+      "issues": ""
+    },
+    {
+      "symbol": "INTC",
+      "issues": ""
+    },
+    {
+      "symbol": "INTU",
+      "issues": ""
+    },
+    {
+      "symbol": "ISRG",
+      "issues": ""
+    },
+    {
+      "symbol": "JNJ",
+      "issues": ""
+    },
+    {
+      "symbol": "JPM",
+      "issues": ""
+    },
+    {
+      "symbol": "KO",
+      "issues": ""
+    },
+    {
+      "symbol": "LIN",
+      "issues": ""
+    },
+    {
+      "symbol": "LLY",
+      "issues": ""
+    },
+    {
+      "symbol": "LMT",
+      "issues": ""
+    },
+    {
+      "symbol": "LOW",
+      "issues": ""
+    },
+    {
+      "symbol": "LRCX",
+      "issues": ""
+    },
+    {
+      "symbol": "MA",
+      "issues": ""
+    },
+    {
+      "symbol": "MCD",
+      "issues": ""
+    },
+    {
+      "symbol": "MDLZ",
+      "issues": ""
+    },
+    {
+      "symbol": "MDT",
+      "issues": ""
+    },
+    {
+      "symbol": "META",
+      "issues": ""
+    },
+    {
+      "symbol": "MMM",
+      "issues": ""
+    },
+    {
+      "symbol": "MO",
+      "issues": ""
+    },
+    {
+      "symbol": "MRK",
+      "issues": ""
+    },
+    {
+      "symbol": "MS",
+      "issues": ""
+    },
+    {
+      "symbol": "MSFT",
+      "issues": ""
+    },
+    {
+      "symbol": "MU",
+      "issues": ""
+    },
+    {
+      "symbol": "NEE",
+      "issues": ""
+    },
+    {
+      "symbol": "NFLX",
+      "issues": ""
+    },
+    {
+      "symbol": "NOW",
+      "issues": ""
+    },
+    {
+      "symbol": "NVDA",
+      "issues": ""
+    },
+    {
+      "symbol": "ORCL",
+      "issues": ""
+    },
+    {
+      "symbol": "PANW",
+      "issues": ""
+    },
+    {
+      "symbol": "PEP",
+      "issues": ""
+    },
+    {
+      "symbol": "PFE",
+      "issues": ""
+    },
+    {
+      "symbol": "PG",
+      "issues": ""
+    },
+    {
+      "symbol": "PLTR",
+      "issues": ""
+    },
+    {
+      "symbol": "PM",
+      "issues": ""
+    },
+    {
+      "symbol": "QCOM",
+      "issues": ""
+    },
+    {
+      "symbol": "RTX",
+      "issues": ""
+    },
+    {
+      "symbol": "SBUX",
+      "issues": ""
+    },
+    {
+      "symbol": "SCHW",
+      "issues": ""
+    },
+    {
+      "symbol": "SNDK",
+      "issues": ""
+    },
+    {
+      "symbol": "SO",
+      "issues": ""
+    },
+    {
+      "symbol": "T",
+      "issues": ""
+    },
+    {
+      "symbol": "TMO",
+      "issues": ""
+    },
+    {
+      "symbol": "TMUS",
+      "issues": ""
+    },
+    {
+      "symbol": "TSLA",
+      "issues": ""
+    },
+    {
+      "symbol": "TXN",
+      "issues": ""
+    },
+    {
+      "symbol": "UBER",
+      "issues": ""
+    },
+    {
+      "symbol": "UNH",
+      "issues": ""
+    },
+    {
+      "symbol": "UNP",
+      "issues": ""
+    },
+    {
+      "symbol": "UPS",
+      "issues": ""
+    },
+    {
+      "symbol": "USB",
+      "issues": ""
+    },
+    {
+      "symbol": "V",
+      "issues": ""
+    },
+    {
+      "symbol": "VZ",
+      "issues": ""
+    },
+    {
+      "symbol": "WFC",
+      "issues": ""
+    },
+    {
+      "symbol": "WMT",
+      "issues": ""
+    },
+    {
+      "symbol": "XOM",
+      "issues": ""
+    }
+  ]
 }
