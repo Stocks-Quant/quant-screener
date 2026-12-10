@@ -1,6 +1,6 @@
 # Optionsaktivität: Analyse für den Handelstag 2026-12-08
 
-Erstellt 2026-12-10T01:50:04Z aus Dateien des Datenagenten. Quelle: Yahoo Finance via yfinance 1.8.0 (inoffizielle Schnittstelle, Daten verzögert).
+Erstellt 2026-12-10T04:02:38Z aus Dateien des Datenagenten. Quelle: Yahoo Finance via yfinance 1.8.0 (inoffizielle Schnittstelle, Daten verzögert).
 Open Interest nach Handelsschluss: **TEILWEISE**. Vollständige Datensätze: 92 von 101. Mit ausreichender Baseline (15 Tage): 101.
 Anteil des Universums mit erhöhtem Optionsvolumen: 6 %.
 
