@@ -1,0 +1,461 @@
+{
+  "session": "2026-12-08",
+  "generated_at": "2026-12-10T01:50:04Z",
+  "status": "OK",
+  "source": "Yahoo Finance via yfinance 1.8.0 (inoffizielle Schnittstelle, Daten verzögert)",
+  "oi_status": "TEILWEISE",
+  "n_tickers": 101,
+  "n_complete": 92,
+  "n_baseline_ok": 101,
+  "min_history": 15,
+  "market_elevated_share": 0.0594059405940594,
+  "rules": {
+    "unusual": "robustes z des Optionsvolumens >= 2.0 und mindestens 2.0x Median der eigenen letzten 30 Tage",
+    "opened": "OI an den aktivsten Kontrakten gestiegen um >= 30 % ihres Volumens",
+    "price_quiet": "|Kurs-z| < 1.0 (Tagesrendite relativ zur eigenen 20-Tage-Volatilität)",
+    "ranking": "nach Ungewöhnlichkeit relativ zur eigenen Historie, nicht nach absoluter Größe"
+  },
+  "cannot_determine": [
+    "ob das Volumen Käufe oder Verkäufe waren (jeder Kontrakt hat einen Käufer und einen Verkäufer)",
+    "ob der Handel für die Gegenseite eröffnend oder schließend war",
+    "ob es sich um eine Richtungswette oder um eine Absicherung handelt"
+  ],
+  "candidates": [
+    {
+      "rank": 1,
+      "symbol": "JPM",
+      "name": "JPMorgan Chase",
+      "sector": "Financials",
+      "option_volume": 91370.0,
+      "baseline_median": 33141.5,
+      "option_volume_ratio": 2.756966341294148,
+      "option_volume_z": 2.4853616772033975,
+      "option_volume_pctile": 100.0,
+      "baseline_n": 30,
+      "call_volume": 24716.0,
+      "put_volume": 66654.0,
+      "cp_ratio": 0.3708104539862574,
+      "cp_ratio_30d": 0.9681544103614221,
+      "delta_oi_calls": 205280.0,
+      "delta_oi_puts": 278938.0,
+      "top_open_share": 1.3174714849163203,
+      "oi_classification": "überwiegend neu eröffnet",
+      "oi_base_check": "ABWEICHUNG 17,1 %",
+      "oi_consistency": "bei 4 Kontrakt(en) ist die OI-Veränderung größer als das Volumen: Datenbasis prüfen",
+      "price": {
+        "close": 311.5299987792969,
+        "return_1d": -0.010324671238971184,
+        "price_z": -0.7001595459856275,
+        "sector_etf": "XLF",
+        "sector_return_1d": 0.0021333143446180536,
+        "stock_rel_volume_30d": 1.454067917696065
+      },
+      "events": {
+        "next_earnings": "UNAVAILABLE",
+        "days_to_earnings": "UNAVAILABLE",
+        "ex_dividend_date": "UNAVAILABLE",
+        "structural_event": "UNAVAILABLE"
+      },
+      "boring_hints_from_code": [],
+      "top_contracts": [
+        {
+          "contract": "JPM270115P00290000",
+          "type": "put",
+          "expiry": "2027-01-15",
+          "strike": 290.0,
+          "volume": 23177.0,
+          "oi_start": 0.0,
+          "oi_after": 43503.0,
+          "delta_oi": 43503.0,
+          "in_the_money": false,
+          "last_price": 4.55,
+          "implied_vol": 0.062509375,
+          "note": ""
+        },
+        {
+          "contract": "JPM261211P00290000",
+          "type": "put",
+          "expiry": "2026-12-11",
+          "strike": 290.0,
+          "volume": 4382.0,
+          "oi_start": 0.0,
+          "oi_after": 1336.0,
+          "delta_oi": 1336.0,
+          "in_the_money": false,
+          "last_price": 0.24,
+          "implied_vol": 0.12500875,
+          "note": ""
+        },
+        {
+          "contract": "JPM261211P00300000",
+          "type": "put",
+          "expiry": "2026-12-11",
+          "strike": 300.0,
+          "volume": 4103.0,
+          "oi_start": 0.0,
+          "oi_after": 1659.0,
+          "delta_oi": 1659.0,
+          "in_the_money": false,
+          "last_price": 0.89,
+          "implied_vol": 0.12500875,
+          "note": ""
+        },
+        {
+          "contract": "JPM261211P00295000",
+          "type": "put",
+          "expiry": "2026-12-11",
+          "strike": 295.0,
+          "volume": 3947.0,
+          "oi_start": 0.0,
+          "oi_after": 1138.0,
+          "delta_oi": 1138.0,
+          "in_the_money": false,
+          "last_price": 0.42,
+          "implied_vol": 0.12500875,
+          "note": ""
+        },
+        {
+          "contract": "JPM261218P00300000",
+          "type": "put",
+          "expiry": "2026-12-18",
+          "strike": 300.0,
+          "volume": 3147.0,
+          "oi_start": 0.0,
+          "oi_after": 5232.0,
+          "delta_oi": 5232.0,
+          "in_the_money": false,
+          "last_price": 2.25,
+          "implied_vol": 0.062509375,
+          "note": ""
+        },
+        {
+          "contract": "JPM261211P00305000",
+          "type": "put",
+          "expiry": "2026-12-11",
+          "strike": 305.0,
+          "volume": 2089.0,
+          "oi_start": 0.0,
+          "oi_after": 2951.0,
+          "delta_oi": 2951.0,
+          "in_the_money": false,
+          "last_price": 1.74,
+          "implied_vol": 0.062509375,
+          "note": ""
+        },
+        {
+          "contract": "JPM261211C00330000",
+          "type": "call",
+          "expiry": "2026-12-11",
+          "strike": 330.0,
+          "volume": 1632.0,
+          "oi_start": 0.0,
+          "oi_after": 1266.0,
+          "delta_oi": 1266.0,
+          "in_the_money": false,
+          "last_price": 0.11,
+          "implied_vol": 0.12500875,
+          "note": ""
+        },
+        {
+          "contract": "JPM261211C00320000",
+          "type": "call",
+          "expiry": "2026-12-11",
+          "strike": 320.0,
+          "volume": 1600.0,
+          "oi_start": 0.0,
+          "oi_after": 1216.0,
+          "delta_oi": 1216.0,
+          "in_the_money": false,
+          "last_price": 1.0,
+          "implied_vol": 0.062509375,
+          "note": ""
+        },
+        {
+          "contract": "JPM261211P00285000",
+          "type": "put",
+          "expiry": "2026-12-11",
+          "strike": 285.0,
+          "volume": 1453.0,
+          "oi_start": 0.0,
+          "oi_after": 697.0,
+          "delta_oi": 697.0,
+          "in_the_money": false,
+          "last_price": 0.13,
+          "implied_vol": 0.2500075,
+          "note": ""
+        },
+        {
+          "contract": "JPM261218P00310000",
+          "type": "put",
+          "expiry": "2026-12-18",
+          "strike": 310.0,
+          "volume": 1375.0,
+          "oi_start": 0.0,
+          "oi_after": 2798.0,
+          "delta_oi": 2798.0,
+          "in_the_money": false,
+          "last_price": 5.1,
+          "implied_vol": 0.007822421875,
+          "note": ""
+        }
+      ],
+      "timestamps": {
+        "price_fetched_at": "2026-12-09T06:11:04Z",
+        "options_fetched_at": "2026-12-09T06:11:04Z",
+        "options_last_trade_et": "2026-12-08T15:59:59-05:00",
+        "oi_after_fetched_at": "2026-12-10T01:50:02Z"
+      }
+    },
+    {
+      "rank": 2,
+      "symbol": "DHR",
+      "name": "Danaher Corporation",
+      "sector": "Health Care",
+      "option_volume": 5305.0,
+      "baseline_median": 1562.0,
+      "option_volume_ratio": 3.3962868117797695,
+      "option_volume_z": 2.0920222818314542,
+      "option_volume_pctile": 86.66666666666667,
+      "baseline_n": 30,
+      "call_volume": 2968.0,
+      "put_volume": 2337.0,
+      "cp_ratio": 1.2700042789901582,
+      "cp_ratio_30d": 1.3305084745762712,
+      "delta_oi_calls": 40472.0,
+      "delta_oi_puts": 28071.0,
+      "top_open_share": 0.9987481744210307,
+      "oi_classification": "überwiegend neu eröffnet",
+      "oi_base_check": "ABWEICHUNG 10,7 %",
+      "oi_consistency": "bei 4 Kontrakt(en) ist die OI-Veränderung größer als das Volumen: Datenbasis prüfen",
+      "price": {
+        "close": 235.6199951171875,
+        "return_1d": 0.009944243613726034,
+        "price_z": 0.6660057874005664,
+        "sector_etf": "XLV",
+        "sector_return_1d": -0.0012948647842717653,
+        "stock_rel_volume_30d": 0.7349565691746045
+      },
+      "events": {
+        "next_earnings": "UNAVAILABLE",
+        "days_to_earnings": "UNAVAILABLE",
+        "ex_dividend_date": "UNAVAILABLE",
+        "structural_event": "UNAVAILABLE"
+      },
+      "boring_hints_from_code": [
+        "82 % des Top-Volumens verfällt innerhalb von 7 Tagen"
+      ],
+      "top_contracts": [
+        {
+          "contract": "DHR261211C00237500",
+          "type": "call",
+          "expiry": "2026-12-11",
+          "strike": 237.5,
+          "volume": 1162.0,
+          "oi_start": 0.0,
+          "oi_after": 1208.0,
+          "delta_oi": 1208.0,
+          "in_the_money": false,
+          "last_price": 2.6,
+          "implied_vol": 0.0312596875,
+          "note": ""
+        },
+        {
+          "contract": "DHR261211P00225000",
+          "type": "put",
+          "expiry": "2026-12-11",
+          "strike": 225.0,
+          "volume": 724.0,
+          "oi_start": 0.0,
+          "oi_after": 925.0,
+          "delta_oi": 925.0,
+          "in_the_money": false,
+          "last_price": 0.3,
+          "implied_vol": 0.12500875,
+          "note": ""
+        },
+        {
+          "contract": "DHR261211P00222500",
+          "type": "put",
+          "expiry": "2026-12-11",
+          "strike": 222.5,
+          "volume": 723.0,
+          "oi_start": 0.0,
+          "oi_after": 574.0,
+          "delta_oi": 574.0,
+          "in_the_money": false,
+          "last_price": 0.14,
+          "implied_vol": 0.12500875,
+          "note": ""
+        },
+        {
+          "contract": "DHR261218C00245000",
+          "type": "call",
+          "expiry": "2026-12-18",
+          "strike": 245.0,
+          "volume": 571.0,
+          "oi_start": 0.0,
+          "oi_after": 113.0,
+          "delta_oi": 113.0,
+          "in_the_money": false,
+          "last_price": 1.5,
+          "implied_vol": 0.062509375,
+          "note": ""
+        },
+        {
+          "contract": "DHR261211C00235000",
+          "type": "call",
+          "expiry": "2026-12-11",
+          "strike": 235.0,
+          "volume": 559.0,
+          "oi_start": 0.0,
+          "oi_after": 678.0,
+          "delta_oi": 678.0,
+          "in_the_money": true,
+          "last_price": 4.0,
+          "implied_vol": 1.0000000000000003e-05,
+          "note": ""
+        },
+        {
+          "contract": "DHR261211P00227500",
+          "type": "put",
+          "expiry": "2026-12-11",
+          "strike": 227.5,
+          "volume": 311.0,
+          "oi_start": 0.0,
+          "oi_after": 317.0,
+          "delta_oi": 317.0,
+          "in_the_money": false,
+          "last_price": 0.54,
+          "implied_vol": 0.12500875,
+          "note": ""
+        },
+        {
+          "contract": "DHR261211P00230000",
+          "type": "put",
+          "expiry": "2026-12-11",
+          "strike": 230.0,
+          "volume": 273.0,
+          "oi_start": 0.0,
+          "oi_after": 274.0,
+          "delta_oi": 274.0,
+          "in_the_money": false,
+          "last_price": 1.0,
+          "implied_vol": 0.062509375,
+          "note": ""
+        },
+        {
+          "contract": "DHR261211C00240000",
+          "type": "call",
+          "expiry": "2026-12-11",
+          "strike": 240.0,
+          "volume": 194.0,
+          "oi_start": 0.0,
+          "oi_after": 265.0,
+          "delta_oi": 265.0,
+          "in_the_money": false,
+          "last_price": 1.45,
+          "implied_vol": 0.062509375,
+          "note": ""
+        },
+        {
+          "contract": "DHR270319P00210000",
+          "type": "put",
+          "expiry": "2027-03-19",
+          "strike": 210.0,
+          "volume": 142.0,
+          "oi_start": 0.0,
+          "oi_after": 301.0,
+          "delta_oi": 301.0,
+          "in_the_money": false,
+          "last_price": 6.0,
+          "implied_vol": 0.062509375,
+          "note": ""
+        },
+        {
+          "contract": "DHR261231C00245000",
+          "type": "call",
+          "expiry": "2026-12-31",
+          "strike": 245.0,
+          "volume": 134.0,
+          "oi_start": 0.0,
+          "oi_after": 132.0,
+          "delta_oi": 132.0,
+          "in_the_money": false,
+          "last_price": 2.84,
+          "implied_vol": 0.0312596875,
+          "note": ""
+        }
+      ],
+      "timestamps": {
+        "price_fetched_at": "2026-12-09T06:09:23Z",
+        "options_fetched_at": "2026-12-09T06:09:24Z",
+        "options_last_trade_et": "2026-12-08T15:59:46-05:00",
+        "oi_after_fetched_at": "2026-12-10T01:50:02Z"
+      }
+    }
+  ],
+  "elevated_not_candidates": [
+    {
+      "symbol": "BMY",
+      "option_volume_z": 3.1326354566221584,
+      "option_volume_ratio": 3.9909632290386616,
+      "reason": "Kurs hat sich bereits deutlich bewegt (z = -2,3)"
+    },
+    {
+      "symbol": "IBM",
+      "option_volume_z": 3.1113599046678204,
+      "option_volume_ratio": 3.8474023222306974,
+      "reason": "Kurs hat sich bereits deutlich bewegt (z = +2,4)"
+    },
+    {
+      "symbol": "CSCO",
+      "option_volume_z": 2.7442015988886355,
+      "option_volume_ratio": 4.4772095564017285,
+      "reason": "Kurs hat sich bereits deutlich bewegt (z = +1,7)"
+    },
+    {
+      "symbol": "CMCSA",
+      "option_volume_z": 2.644175470140859,
+      "option_volume_ratio": 6.2025184992859925,
+      "reason": "Kurs hat sich bereits deutlich bewegt (z = +5,8)"
+    }
+  ],
+  "incomplete": [
+    {
+      "symbol": "AAPL",
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
+    },
+    {
+      "symbol": "AMD",
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
+    },
+    {
+      "symbol": "AMZN",
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
+    },
+    {
+      "symbol": "GOOGL",
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
+    },
+    {
+      "symbol": "META",
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
+    },
+    {
+      "symbol": "MSFT",
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
+    },
+    {
+      "symbol": "MU",
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
+    },
+    {
+      "symbol": "NVDA",
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
+    },
+    {
+      "symbol": "TSLA",
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "run": "morning",
+  "status": "OK",
+  "session": "2026-12-08",
+  "started_at": "2026-12-10T01:43:14Z",
+  "finished_at": "2026-12-10T01:50:02Z",
+  "attempt": 1,
+  "source": "Yahoo Finance via yfinance 1.8.0 (inoffizielle Schnittstelle, Daten verzögert)",
+  "oi_status": "TEILWEISE",
+  "oi_unchanged_share": 0.0,
+  "n_tickers_compared": 101,
+  "oi_stale_symbols": [],
+  "oi_failed_symbols": [
+    "AAPL",
+    "AMD",
+    "AMZN",
+    "GOOGL",
+    "META",
+    "MSFT",
+    "MU",
+    "NVDA",
+    "TSLA"
+  ],
+  "symbols_kept_from_previous_attempt": 0,
+  "request_count": 904,
+  "errors": [
+    "AAPL 2026-12-09: Optionskette AAPL 2026-12-09: Verfallstermin nicht mehr gelistet",
+    "AMD 2026-12-09: Optionskette AMD 2026-12-09: Verfallstermin nicht mehr gelistet",
+    "AMZN 2026-12-09: Optionskette AMZN 2026-12-09: Verfallstermin nicht mehr gelistet",
+    "GOOGL 2026-12-09: Optionskette GOOGL 2026-12-09: Verfallstermin nicht mehr gelistet",
+    "META 2026-12-09: Optionskette META 2026-12-09: Verfallstermin nicht mehr gelistet",
+    "MSFT 2026-12-09: Optionskette MSFT 2026-12-09: Verfallstermin nicht mehr gelistet",
+    "MU 2026-12-09: Optionskette MU 2026-12-09: Verfallstermin nicht mehr gelistet",
+    "NVDA 2026-12-09: Optionskette NVDA 2026-12-09: Verfallstermin nicht mehr gelistet",
+    "TSLA 2026-12-09: Optionskette TSLA 2026-12-09: Verfallstermin nicht mehr gelistet"
+  ],
+  "note": "oi_after ist das Open Interest nach Abschluss des Handelstags (Veröffentlichung über Nacht). STALE: die Quelle zeigt überwiegend noch den alten Stand. TEILWEISE: einzelne Ticker alt oder nicht abrufbar, deren Veränderung ist UNAVAILABLE. Weitere Versuche holen nur diese Ticker neu."
+}
