@@ -1,11 +1,11 @@
 {
   "session": "2026-12-10",
-  "generated_at": "2026-12-11T08:33:51Z",
+  "generated_at": "2026-12-12T04:31:18Z",
   "status": "OK",
   "source": "Yahoo Finance via yfinance 1.8.0 (inoffizielle Schnittstelle, Daten verzögert)",
   "oi_status": "TEILWEISE",
   "n_tickers": 101,
-  "n_complete": 57,
+  "n_complete": 58,
   "n_baseline_ok": 101,
   "min_history": 15,
   "market_elevated_share": 0.009900990099009901,
@@ -36,10 +36,6 @@
     },
     {
       "symbol": "AMD",
-      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
-    },
-    {
-      "symbol": "AMT",
       "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
     },
     {

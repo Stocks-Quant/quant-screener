@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-11T08:33:51Z",
+  "generated_at": "2026-12-12T04:31:19Z",
   "horizon_trading_days": 10,
   "hit_definition": "|Überrendite ggü. Sektor-ETF nach 10 Handelstagen| >= 2.0 Sigma (Sigma aus 60 Tagen vor dem Signal)",
   "groups": {
     "alle_tickertage": {
-      "n": 3231,
-      "hits": 216,
-      "hit_rate": 0.06685236768802229,
+      "n": 3322,
+      "hits": 219,
+      "hit_rate": 0.06592414208308248,
       "ci95": [
-        0.05874417895794366,
-        0.07598934246084856
+        0.05797693290369535,
+        0.07487413252287217
       ],
-      "mean_abs_excess_z": 0.7962801504517742
+      "mean_abs_excess_z": 0.7934900326090845
     },
     "erhoehtes_volumen": {
       "n": 257,
@@ -44,16 +44,16 @@
       "mean_abs_excess_z": 0.9311657694439786
     },
     "alle_ohne_quartalszahlen": {
-      "n": 2398,
-      "hits": 103,
-      "hit_rate": 0.042952460383653045,
+      "n": 2486,
+      "hits": 106,
+      "hit_rate": 0.042638777152051485,
       "ci95": [
-        0.035542017316095485,
-        0.05182494310294298
+        0.03537697110145793,
+        0.05131191705913829
       ],
-      "mean_abs_excess_z": 0.7143479729550074
+      "mean_abs_excess_z": 0.7134732317211268
     }
   },
   "first_session": "2026-10-13",
-  "last_session": "2026-11-25"
+  "last_session": "2026-11-27"
 }
