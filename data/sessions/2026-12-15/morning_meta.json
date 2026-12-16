@@ -2,9 +2,9 @@
   "run": "morning",
   "status": "OK",
   "session": "2026-12-15",
-  "started_at": "2026-12-16T07:25:45Z",
-  "finished_at": "2026-12-16T07:31:59Z",
-  "attempt": 3,
+  "started_at": "2026-12-16T08:00:19Z",
+  "finished_at": "2026-12-16T08:02:32Z",
+  "attempt": 4,
   "source": "Yahoo Finance via yfinance 1.8.0 (inoffizielle Schnittstelle, Daten verzögert)",
   "oi_status": "TEILWEISE",
   "oi_unchanged_share": 0.33663366336633666,
@@ -46,8 +46,8 @@
     "XOM"
   ],
   "oi_failed_symbols": [],
-  "symbols_kept_from_previous_attempt": 0,
-  "request_count": 903,
+  "symbols_kept_from_previous_attempt": 67,
+  "request_count": 306,
   "errors": [],
   "note": "oi_after ist das Open Interest nach Abschluss des Handelstags (Veröffentlichung über Nacht). STALE: die Quelle zeigt überwiegend noch den alten Stand. TEILWEISE: einzelne Ticker alt oder nicht abrufbar, deren Veränderung ist UNAVAILABLE. Weitere Versuche holen nur diese Ticker neu."
 }
