@@ -1,11 +1,11 @@
 {
   "session": "2026-12-15",
-  "generated_at": "2026-12-16T06:33:45Z",
+  "generated_at": "2026-12-16T07:32:00Z",
   "status": "OK",
   "source": "Yahoo Finance via yfinance 1.8.0 (inoffizielle Schnittstelle, Daten verzögert)",
-  "oi_status": "STALE",
+  "oi_status": "TEILWEISE",
   "n_tickers": 101,
-  "n_complete": 0,
+  "n_complete": 67,
   "n_baseline_ok": 101,
   "min_history": 15,
   "market_elevated_share": 0.0,
@@ -24,408 +24,140 @@
   "elevated_not_candidates": [],
   "incomplete": [
     {
-      "symbol": "AAPL",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
       "symbol": "ABBV",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "ABT",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "ACN",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "ADBE",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "AMAT",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "AMD",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "AMGN",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "AMT",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "AMZN",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "ANET",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "AVGO",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "AXP",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "BA",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "BAC",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "BKNG",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "BLK",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "BMY",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "BNY",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "BRK.B",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
     },
     {
       "symbol": "C",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "CAT",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "CMCSA",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "COF",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "COP",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "COST",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "CRM",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "CSCO",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
     },
     {
       "symbol": "CVS",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
     },
     {
       "symbol": "CVX",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "DE",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "DELL",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "DHR",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
     },
     {
       "symbol": "DIS",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "DUK",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "EMR",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
     },
     {
       "symbol": "FDX",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "GD",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "GE",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "GEV",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
     },
     {
       "symbol": "GILD",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
     },
     {
       "symbol": "GM",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
     },
     {
       "symbol": "GOOG",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
     },
     {
       "symbol": "GOOGL",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "GS",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
     },
     {
       "symbol": "HD",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "IBM",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
     },
     {
       "symbol": "INTC",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "INTU",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "ISRG",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
     },
     {
       "symbol": "JNJ",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "JPM",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
     },
     {
       "symbol": "KO",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "LIN",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "LLY",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
     },
     {
       "symbol": "LMT",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "LOW",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
     },
     {
       "symbol": "LRCX",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "MA",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
     },
     {
       "symbol": "MCD",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
     },
     {
       "symbol": "MDLZ",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "MDT",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "META",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "MMM",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
     },
     {
       "symbol": "MO",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "MRK",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "MS",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
     },
     {
       "symbol": "MSFT",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "MU",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "NEE",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "NFLX",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
     },
     {
       "symbol": "NOW",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "NVDA",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
     },
     {
       "symbol": "ORCL",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "PANW",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "PEP",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
     },
     {
       "symbol": "PFE",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "PG",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
     },
     {
       "symbol": "PLTR",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
     },
     {
       "symbol": "PM",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "QCOM",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "RTX",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
     },
     {
       "symbol": "SBUX",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "SCHW",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "SNDK",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "SO",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
     },
     {
       "symbol": "T",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "TMO",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "TMUS",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "TSLA",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "TXN",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
     },
     {
       "symbol": "UBER",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
     },
     {
       "symbol": "UNH",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "UNP",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
     },
     {
       "symbol": "UPS",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
     },
     {
       "symbol": "USB",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "V",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
     },
     {
       "symbol": "VZ",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
-    },
-    {
-      "symbol": "WFC",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
     },
     {
       "symbol": "WMT",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
     },
     {
       "symbol": "XOM",
-      "issues": "OI-Veränderung UNAVAILABLE (Morgen-Lauf: STALE)"
+      "issues": "OI-Veränderung UNAVAILABLE (Quelle für diesen Ticker nicht aktualisiert oder nicht abrufbar)"
     }
   ]
 }
