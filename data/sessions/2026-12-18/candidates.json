@@ -1,0 +1,56 @@
+{
+  "session": "2026-12-18",
+  "generated_at": "2026-12-21T20:31:52Z",
+  "status": "OK",
+  "source": "Yahoo Finance via yfinance 1.9.0 (inoffizielle Schnittstelle, Daten verzögert)",
+  "oi_status": "OK",
+  "n_tickers": 101,
+  "n_complete": 100,
+  "n_baseline_ok": 101,
+  "min_history": 15,
+  "market_elevated_share": 0.039603960396039604,
+  "rules": {
+    "unusual": "robustes z des Optionsvolumens >= 2.0 und mindestens 2.0x Median der eigenen letzten 30 Tage",
+    "opened": "OI an den aktivsten Kontrakten gestiegen um >= 30 % ihres Volumens",
+    "price_quiet": "|Kurs-z| < 1.0 (Tagesrendite relativ zur eigenen 20-Tage-Volatilität)",
+    "ranking": "nach Ungewöhnlichkeit relativ zur eigenen Historie, nicht nach absoluter Größe"
+  },
+  "cannot_determine": [
+    "ob das Volumen Käufe oder Verkäufe waren (jeder Kontrakt hat einen Käufer und einen Verkäufer)",
+    "ob der Handel für die Gegenseite eröffnend oder schließend war",
+    "ob es sich um eine Richtungswette oder um eine Absicherung handelt"
+  ],
+  "candidates": [],
+  "elevated_not_candidates": [
+    {
+      "symbol": "UNP",
+      "option_volume_z": 3.6722074774887967,
+      "option_volume_ratio": 12.153363541303591,
+      "reason": "OI-Veränderung: gemischt, nicht eindeutig"
+    },
+    {
+      "symbol": "BKNG",
+      "option_volume_z": 2.5616477384293606,
+      "option_volume_ratio": 3.550723267467146,
+      "reason": "OI-Veränderung nicht verfügbar: ohne sie ist die Aktivität kein Beleg für irgendetwas"
+    },
+    {
+      "symbol": "ISRG",
+      "option_volume_z": 2.4929999169008727,
+      "option_volume_ratio": 2.82576657951034,
+      "reason": "OI-Veränderung: gemischt, nicht eindeutig"
+    },
+    {
+      "symbol": "PEP",
+      "option_volume_z": 2.0504949534586694,
+      "option_volume_ratio": 2.808487186552769,
+      "reason": "OI-Veränderung: überwiegend geschlossen"
+    }
+  ],
+  "incomplete": [
+    {
+      "symbol": "BKNG",
+      "issues": "OI-Veränderung nur für 27 % des Top-Volumens verfügbar"
+    }
+  ]
+}
