@@ -1,6 +1,6 @@
 # Trefferquote des Screeners
 
-Stand 2026-12-21T20:31:54Z. Treffer: |Überrendite ggü. Sektor-ETF nach 10 Handelstagen| >= 2.0 Sigma (Sigma aus 60 Tagen vor dem Signal).
+Stand 2026-12-22T18:21:06Z. Treffer: |Überrendite ggü. Sektor-ETF nach 10 Handelstagen| >= 2.0 Sigma (Sigma aus 60 Tagen vor dem Signal).
 
 Zeitraum der Signale: 2026-10-13 bis 2026-12-04.
 
