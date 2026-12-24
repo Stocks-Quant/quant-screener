@@ -1,6 +1,6 @@
 {
   "session": "2026-12-23",
-  "generated_at": "2026-12-24T20:53:25Z",
+  "generated_at": "2026-12-24T22:03:45Z",
   "status": "OK",
   "source": "Yahoo Finance via yfinance 1.9.0 (inoffizielle Schnittstelle, Daten verzögert)",
   "oi_status": "STALE",
@@ -24,7 +24,7 @@
   "elevated_not_candidates": [
     {
       "symbol": "PM",
-      "option_volume_z": 5.4293731058916865,
+      "option_volume_z": 5.429373105891678,
       "option_volume_ratio": 9.07518115942029,
       "reason": "OI-Veränderung nicht verfügbar: ohne sie ist die Aktivität kein Beleg für irgendetwas"
     },
@@ -48,7 +48,7 @@
     },
     {
       "symbol": "AMGN",
-      "option_volume_z": 2.0877666801993193,
+      "option_volume_z": 2.087766680199312,
       "option_volume_ratio": 2.2432984733742036,
       "reason": "OI-Veränderung nicht verfügbar: ohne sie ist die Aktivität kein Beleg für irgendetwas"
     }
