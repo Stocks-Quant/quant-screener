@@ -1,12 +1,12 @@
 {
-  "latest_session": "2026-12-23",
-  "generated_at": "2026-12-24T22:03:45Z",
+  "latest_session": "2026-12-24",
+  "generated_at": "2026-12-25T19:21:24Z",
   "oi_status": "STALE",
   "n_candidates": 0,
   "n_complete": 0,
   "files": {
-    "candidates.json": "data/sessions/2026-12-23/candidates.json",
-    "report.md": "data/sessions/2026-12-23/report.md",
-    "analysis.csv": "data/sessions/2026-12-23/analysis.csv"
+    "candidates.json": "data/sessions/2026-12-24/candidates.json",
+    "report.md": "data/sessions/2026-12-24/report.md",
+    "analysis.csv": "data/sessions/2026-12-24/analysis.csv"
   }
 }
