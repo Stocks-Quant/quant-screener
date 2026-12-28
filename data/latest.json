@@ -1,9 +1,9 @@
 {
   "latest_session": "2026-12-24",
-  "generated_at": "2026-12-25T21:59:08Z",
-  "oi_status": "TEILWEISE",
+  "generated_at": "2026-12-28T21:43:53Z",
+  "oi_status": "OK",
   "n_candidates": 0,
-  "n_complete": 44,
+  "n_complete": 101,
   "files": {
     "candidates.json": "data/sessions/2026-12-24/candidates.json",
     "report.md": "data/sessions/2026-12-24/report.md",
