@@ -1,0 +1,57 @@
+{
+  "session": "2026-12-30",
+  "generated_at": "2026-12-31T19:05:17Z",
+  "status": "OK",
+  "source": "Yahoo Finance via yfinance 1.9.0 (inoffizielle Schnittstelle, Daten verzögert)",
+  "oi_status": "OK",
+  "n_tickers": 101,
+  "n_complete": 101,
+  "n_baseline_ok": 101,
+  "min_history": 15,
+  "market_elevated_share": 0.04950495049504951,
+  "rules": {
+    "unusual": "robustes z des Optionsvolumens >= 2.0 und mindestens 2.0x Median der eigenen letzten 30 Tage",
+    "opened": "OI an den aktivsten Kontrakten gestiegen um >= 30 % ihres Volumens",
+    "price_quiet": "|Kurs-z| < 1.0 (Tagesrendite relativ zur eigenen 20-Tage-Volatilität)",
+    "ranking": "nach Ungewöhnlichkeit relativ zur eigenen Historie, nicht nach absoluter Größe"
+  },
+  "cannot_determine": [
+    "ob das Volumen Käufe oder Verkäufe waren (jeder Kontrakt hat einen Käufer und einen Verkäufer)",
+    "ob der Handel für die Gegenseite eröffnend oder schließend war",
+    "ob es sich um eine Richtungswette oder um eine Absicherung handelt"
+  ],
+  "candidates": [],
+  "elevated_not_candidates": [
+    {
+      "symbol": "PLTR",
+      "option_volume_z": 3.7135753142135197,
+      "option_volume_ratio": 2.4028125850291424,
+      "reason": "OI-Veränderung: gemischt, nicht eindeutig"
+    },
+    {
+      "symbol": "USB",
+      "option_volume_z": 2.7188122244282233,
+      "option_volume_ratio": 6.062822085889571,
+      "reason": "OI-Veränderung: gemischt, nicht eindeutig"
+    },
+    {
+      "symbol": "DE",
+      "option_volume_z": 2.7146024481633346,
+      "option_volume_ratio": 5.798722044728435,
+      "reason": "OI-Veränderung: gemischt, nicht eindeutig"
+    },
+    {
+      "symbol": "BMY",
+      "option_volume_z": 2.572151378694992,
+      "option_volume_ratio": 3.5322148003997267,
+      "reason": "OI-Veränderung: gemischt, nicht eindeutig"
+    },
+    {
+      "symbol": "MDLZ",
+      "option_volume_z": 2.0253234366649444,
+      "option_volume_ratio": 5.774230330672748,
+      "reason": "OI-Veränderung: gemischt, nicht eindeutig"
+    }
+  ],
+  "incomplete": []
+}
