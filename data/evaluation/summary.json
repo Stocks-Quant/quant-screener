@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-31T19:05:18Z",
+  "generated_at": "2027-01-01T19:05:54Z",
   "horizon_trading_days": 10,
   "hit_definition": "|Überrendite ggü. Sektor-ETF nach 10 Handelstagen| >= 2.0 Sigma (Sigma aus 60 Tagen vor dem Signal)",
   "groups": {
     "alle_tickertage": {
-      "n": 3967,
+      "n": 4068,
       "hits": 241,
-      "hit_rate": 0.06075119737837156,
+      "hit_rate": 0.059242871189773845,
       "ci95": [
-        0.053734114423983244,
-        0.06861818489714808
+        0.0523954661451716,
+        0.06692194541622118
       ],
-      "mean_abs_excess_z": 0.7755951086470774
+      "mean_abs_excess_z": 0.7677142933520655
     },
     "erhoehtes_volumen": {
-      "n": 276,
+      "n": 279,
       "hits": 19,
-      "hit_rate": 0.06884057971014493,
+      "hit_rate": 0.06810035842293907,
       "ci95": [
-        0.04451040247523258,
-        0.10500846820017809
+        0.044027015485647206,
+        0.10390596184159177
       ],
-      "mean_abs_excess_z": 0.839475256444882
+      "mean_abs_excess_z": 0.8348963259298823
     },
     "kandidaten": {
       "n": 60,
@@ -44,16 +44,16 @@
       "mean_abs_excess_z": 0.8478861139047376
     },
     "alle_ohne_quartalszahlen": {
-      "n": 3101,
+      "n": 3200,
       "hits": 126,
-      "hit_rate": 0.040632054176072234,
+      "hit_rate": 0.039375,
       "ci95": [
-        0.03423235036833475,
-        0.048168503833051886
+        0.03317016915652783,
+        0.046684465354741383
       ],
-      "mean_abs_excess_z": 0.7036816795378192
+      "mean_abs_excess_z": 0.6958507346521351
     }
   },
   "first_session": "2026-10-13",
-  "last_session": "2026-12-15"
+  "last_session": "2026-12-16"
 }
